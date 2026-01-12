@@ -1,0 +1,44 @@
+body {
+  background: black;
+  color: white;
+  font-family: Arial;
+  padding: 40px;
+}
+
+.form {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.form div {
+  display: flex;
+  flex-direction: column;
+}
+
+input {
+  padding: 8px;
+  width: 250px;
+  margin-top: 5px;
+}
+
+button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.employee {
+  display: flex;
+  justify-content: space-between;
+  width: 400px;
+  margin: 10px 0;
+}
+
+.error {
+  color: red;
+}
+
+.success {
+  color: green;
+}

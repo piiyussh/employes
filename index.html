@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Employees List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>New Employees</h1>
+
+  <div class="form">
+    <div>
+      <label>Enter Name</label>
+      <input id="name" placeholder="Enter Name">
+    </div>
+
+    <div>
+      <label>Enter Profession</label>
+      <input id="profession" placeholder="Enter Profession">
+    </div>
+
+    <div>
+      <label>Enter Age</label>
+      <input id="age" placeholder="Enter Age">
+    </div>
+  </div>
+
+  <button onclick="addEmployee()">Add User</button>
+
+  <p id="message"></p>
+
+  <h2>Added Employees</h2>
+  <p id="count">0 Employees Added</p>
+
+  <div id="list"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
